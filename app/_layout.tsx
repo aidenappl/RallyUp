@@ -8,6 +8,7 @@ export default function RootLayout() {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time mount flag so the redirect runs after the root navigator mounts
     setMounted(true);
   }, []);
 

@@ -67,7 +67,6 @@ export default function OnboardingScreen() {
         style={styles.input}
       />
 
-      {/* @ts-expect-error - react-native-phone-number-input has React 19 compatibility issues */}
       <PhoneInput
         ref={phoneInputRef}
         defaultCode="US"
